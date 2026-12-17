@@ -41,7 +41,7 @@ public class CreateClinicianCategoryCommandHandler(
                 clinician.AddClinicianCategory(clinicianCategory);
             
             // Returning output model
-            return new ClinicianCategoryDetailedOutputModel(clinicianCategory, clinicianCategory.Clinicians);
+            return new ClinicianCategoryDetailedOutputModel(clinicianCategory, clinicians);
         }, cancellationToken);
     }
 }
