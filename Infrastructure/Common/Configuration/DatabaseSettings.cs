@@ -19,8 +19,5 @@ public class DatabaseSettings
     public required string Password { get; init; }
     
     [Required]
-    public required string Port { get; init; }
-    
-    [Required]
-    public required string Version { get; init; }
+    public required int Port { get; init; }
 }
