@@ -169,22 +169,18 @@ public class DatabaseContext(DbContextOptions<DatabaseContext> options) : DbCont
 
             // Symptoms
             entity.Property(appointmentProtocol => appointmentProtocol.Symptoms)
-                .HasColumnType("TEXT")
                 .HasMaxLength(Lengths.Symptoms);
             
             // Diagnosis
             entity.Property(appointmentProtocol => appointmentProtocol.Diagnosis)
-                .HasColumnType("TEXT")
                 .HasMaxLength(Lengths.Diagnosis);
             
             // Treatment
             entity.Property(appointmentProtocol => appointmentProtocol.Treatment)
-                .HasColumnType("TEXT")
                 .HasMaxLength(Lengths.Treatment);
             
             // Remarks
             entity.Property(appointmentProtocol => appointmentProtocol.Remarks)
-                .HasColumnType("TEXT")
                 .HasMaxLength(Lengths.AppointmentProtocolRemarks);
             
             // Status
@@ -250,7 +246,6 @@ public class DatabaseContext(DbContextOptions<DatabaseContext> options) : DbCont
             
             // Appendix
             entity.Property(result => result.Appendix)
-                .HasColumnType("LONGBLOB")
                 .IsRequired();
             
             // AppendixContentType
@@ -265,7 +260,6 @@ public class DatabaseContext(DbContextOptions<DatabaseContext> options) : DbCont
             
             // Remarks
             entity.Property(result => result.Remarks)
-                .HasColumnType("TEXT")
                 .HasMaxLength(Lengths.ResultRemarks);
 
             // Patient
@@ -926,7 +920,6 @@ public class DatabaseContext(DbContextOptions<DatabaseContext> options) : DbCont
 
             // Remarks
             entity.Property(patient => patient.Remarks)
-                .HasColumnType("TEXT")
                 .HasMaxLength(Lengths.PatientRemarks);
             
             // Appointments
