@@ -4,19 +4,19 @@ using Application.Common.Providers;
 using Application.UseCases.ClinicianCategoryUseCases.Commands.DeleteClinicianCategoryCommand;
 using Application.UseCases.ClinicianCategoryUseCases.Queries.ReadClinicianCategoriesQuery;
 using Application.UseCases.ClinicianCategoryUseCases.Queries.ReadClinicianCategoryQuery;
+using ClinicAPI.Common.Authorization;
+using ClinicAPI.Common.Base;
+using ClinicAPI.Common.InputModels.ClinicianInputModels;
+using ClinicAPI.Common.Mappings.ClinicianMappings;
+using ClinicAPI.Common.Utils.Returns;
 using Infrastructure.Common.Configuration;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Options;
-using PMS_ClinicAPI.Common.Authorization;
-using PMS_ClinicAPI.Common.Base;
-using PMS_ClinicAPI.Common.InputModels.ClinicianInputModels;
-using PMS_ClinicAPI.Common.Mappings.ClinicianMappings;
-using PMS_ClinicAPI.Common.Utils.Returns;
 using Swashbuckle.AspNetCore.Annotations;
 
-namespace PMS_ClinicAPI.Controllers.ClinicianControllers;
+namespace ClinicAPI.Controllers.ClinicianControllers;
 
 [ApiController]
 [Route("api/clinicianCategories")]

@@ -1,4 +1,4 @@
-namespace PMS_ClinicAPI.Common.Logging;
+namespace ClinicAPI.Common.Logging;
 
 public static class LogMessages
 {

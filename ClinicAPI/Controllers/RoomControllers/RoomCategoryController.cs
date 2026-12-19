@@ -4,19 +4,19 @@ using Application.Common.Providers;
 using Application.UseCases.RoomCategoryUseCases.Commands.DeleteRoomCategoryCommand;
 using Application.UseCases.RoomCategoryUseCases.Queries.ReadRoomCategoriesQuery;
 using Application.UseCases.RoomCategoryUseCases.Queries.ReadRoomCategoryQuery;
+using ClinicAPI.Common.Authorization;
+using ClinicAPI.Common.Base;
+using ClinicAPI.Common.InputModels.RoomInputModels;
+using ClinicAPI.Common.Mappings.RoomMappings;
+using ClinicAPI.Common.Utils.Returns;
 using Infrastructure.Common.Configuration;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Options;
-using PMS_ClinicAPI.Common.Authorization;
-using PMS_ClinicAPI.Common.Base;
-using PMS_ClinicAPI.Common.InputModels.RoomInputModels;
-using PMS_ClinicAPI.Common.Mappings.RoomMappings;
-using PMS_ClinicAPI.Common.Utils.Returns;
 using Swashbuckle.AspNetCore.Annotations;
 
-namespace PMS_ClinicAPI.Controllers.RoomControllers;
+namespace ClinicAPI.Controllers.RoomControllers;
 
 [ApiController]
 [Route("api/roomCategories")]

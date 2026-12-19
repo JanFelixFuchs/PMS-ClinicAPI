@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using Domain.Common.Enums;
 
-namespace PMS_ClinicAPI.Common.InputModels.IdentityInputModels;
+namespace ClinicAPI.Common.InputModels.IdentityInputModels;
 
 public record UpdateClinicInputModel(
     [Required] string Name,

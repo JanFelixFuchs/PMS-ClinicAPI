@@ -3,9 +3,9 @@ using Application.UseCases.AuthUseCases.Commands.RegisterClinicCommand;
 using Application.UseCases.AuthUseCases.Commands.UpdateClinicCodeCommand;
 using Application.UseCases.AuthUseCases.Commands.UpdatePasswordCommand;
 using Application.UseCases.AuthUseCases.Commands.UpdateUsernameCommand;
-using PMS_ClinicAPI.Common.InputModels.IdentityInputModels;
+using ClinicAPI.Common.InputModels.IdentityInputModels;
 
-namespace PMS_ClinicAPI.Common.Mappings.IdentityMappings;
+namespace ClinicAPI.Common.Mappings.IdentityMappings;
 
 public static class AuthMappings
 {

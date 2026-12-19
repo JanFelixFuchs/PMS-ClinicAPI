@@ -1,8 +1,8 @@
 using Application.UseCases.PatientUseCases.Commands.CreatePatientCommand;
 using Application.UseCases.PatientUseCases.Commands.UpdatePatientCommand;
-using PMS_ClinicAPI.Common.InputModels.PatientInputModels;
+using ClinicAPI.Common.InputModels.PatientInputModels;
 
-namespace PMS_ClinicAPI.Common.Mappings.PatientMappings;
+namespace ClinicAPI.Common.Mappings.PatientMappings;
 
 public static class PatientMappings
 {

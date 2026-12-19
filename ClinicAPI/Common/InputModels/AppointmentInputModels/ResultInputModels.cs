@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace PMS_ClinicAPI.Common.InputModels.AppointmentInputModels;
+namespace ClinicAPI.Common.InputModels.AppointmentInputModels;
 
 public record CreateResultInputModel(
     [Required] string Title,

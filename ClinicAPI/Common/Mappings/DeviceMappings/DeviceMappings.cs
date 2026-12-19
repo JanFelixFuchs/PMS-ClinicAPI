@@ -1,8 +1,8 @@
 using Application.UseCases.DeviceUseCases.Commands.CreateDeviceCommand;
 using Application.UseCases.DeviceUseCases.Commands.UpdateDeviceCommand;
-using PMS_ClinicAPI.Common.InputModels.DeviceInputModels;
+using ClinicAPI.Common.InputModels.DeviceInputModels;
 
-namespace PMS_ClinicAPI.Common.Mappings.DeviceMappings;
+namespace ClinicAPI.Common.Mappings.DeviceMappings;
 
 public static class DeviceMappings
 {

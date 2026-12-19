@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc.Controllers;
 
-namespace PMS_ClinicAPI.Common.Utils.Helper;
+namespace ClinicAPI.Common.Utils.Helper;
 
 public static class EndpointHelper
 {

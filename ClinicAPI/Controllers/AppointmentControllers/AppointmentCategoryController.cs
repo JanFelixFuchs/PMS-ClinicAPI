@@ -4,19 +4,19 @@ using Application.Common.Providers;
 using Application.UseCases.AppointmentCategoryUseCases.Commands.DeleteAppointmentCategoryCommand;
 using Application.UseCases.AppointmentCategoryUseCases.Queries.ReadAppointmentCategoriesQuery;
 using Application.UseCases.AppointmentCategoryUseCases.Queries.ReadAppointmentCategoryQuery;
+using ClinicAPI.Common.Authorization;
+using ClinicAPI.Common.Base;
+using ClinicAPI.Common.InputModels.AppointmentInputModels;
+using ClinicAPI.Common.Mappings.AppointmentMappings;
+using ClinicAPI.Common.Utils.Returns;
 using Infrastructure.Common.Configuration;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Options;
-using PMS_ClinicAPI.Common.Authorization;
-using PMS_ClinicAPI.Common.Base;
-using PMS_ClinicAPI.Common.InputModels.AppointmentInputModels;
-using PMS_ClinicAPI.Common.Mappings.AppointmentMappings;
-using PMS_ClinicAPI.Common.Utils.Returns;
 using Swashbuckle.AspNetCore.Annotations;
 
-namespace PMS_ClinicAPI.Controllers.AppointmentControllers;
+namespace ClinicAPI.Controllers.AppointmentControllers;
 
 [ApiController]
 [Route("api/appointmentCategories")]

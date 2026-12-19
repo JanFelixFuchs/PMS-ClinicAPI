@@ -3,7 +3,7 @@ using Utils.Exceptions.Base;
 using Utils.Exceptions.Errors.Field;
 using Utils.Exceptions.Errors.Types;
 
-namespace PMS_ClinicAPI.Common.Exceptions;
+namespace ClinicAPI.Common.Exceptions;
 
 public class InputModelValidationException(ICollection<FieldError> errors)
     : CustomExceptionBase(

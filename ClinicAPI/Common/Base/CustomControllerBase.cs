@@ -1,15 +1,15 @@
 using System.Net;
 using Application.Common.Providers;
-using Utils.Exceptions.CustomExceptions;
+using ClinicAPI.Common.Logging;
+using ClinicAPI.Common.Utils.Helper;
+using ClinicAPI.Common.Utils.Returns;
 using Infrastructure.Common.Configuration;
 using MediatR;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Options;
-using PMS_ClinicAPI.Common.Logging;
-using PMS_ClinicAPI.Common.Utils.Helper;
-using PMS_ClinicAPI.Common.Utils.Returns;
+using Utils.Exceptions.CustomExceptions;
 
-namespace PMS_ClinicAPI.Common.Base;
+namespace ClinicAPI.Common.Base;
 
 public abstract class CustomControllerBase<TController>(
     ILogger<TController> logger,

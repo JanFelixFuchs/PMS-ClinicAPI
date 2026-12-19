@@ -2,7 +2,7 @@ using System.Net;
 using Utils.Exceptions.Base;
 using Utils.Exceptions.Errors.Types;
 
-namespace PMS_ClinicAPI.Common.Exceptions;
+namespace ClinicAPI.Common.Exceptions;
 
 public class InvalidConfigurationException(string configurationSectionName)
     : CustomExceptionBase(

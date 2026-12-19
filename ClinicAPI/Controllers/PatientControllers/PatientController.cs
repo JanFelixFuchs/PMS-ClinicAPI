@@ -5,20 +5,20 @@ using Application.UseCases.PatientUseCases.Commands.DeletePatientCommand;
 using Application.UseCases.PatientUseCases.Commands.UnarchivePatientCommand;
 using Application.UseCases.PatientUseCases.Queries.ReadPatientQuery;
 using Application.UseCases.PatientUseCases.Queries.ReadPatientsQuery;
+using ClinicAPI.Common.Authorization;
+using ClinicAPI.Common.Base;
+using ClinicAPI.Common.InputModels.PatientInputModels;
+using ClinicAPI.Common.Mappings.PatientMappings;
+using ClinicAPI.Common.Utils.Returns;
 using Infrastructure.Common.Configuration;
 using Infrastructure.Common.Providers;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Options;
-using PMS_ClinicAPI.Common.Authorization;
-using PMS_ClinicAPI.Common.Base;
-using PMS_ClinicAPI.Common.InputModels.PatientInputModels;
-using PMS_ClinicAPI.Common.Mappings.PatientMappings;
-using PMS_ClinicAPI.Common.Utils.Returns;
 using Swashbuckle.AspNetCore.Annotations;
 
-namespace PMS_ClinicAPI.Controllers.PatientControllers;
+namespace ClinicAPI.Controllers.PatientControllers;
 
 [ApiController]
 [Route("api/patients")]

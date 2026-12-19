@@ -1,6 +1,6 @@
 using Serilog.Context;
 
-namespace PMS_ClinicAPI.Common.Middleware;
+namespace ClinicAPI.Common.Middleware;
 
 public class RequestLoggingContextMiddleware(RequestDelegate next)
 {

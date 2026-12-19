@@ -1,8 +1,8 @@
 using Application.UseCases.RoleUseCases.Commands.CreateRoleCommand;
 using Application.UseCases.RoleUseCases.Commands.UpdateRoleCommand;
-using PMS_ClinicAPI.Common.InputModels.IdentityInputModels;
+using ClinicAPI.Common.InputModels.IdentityInputModels;
 
-namespace PMS_ClinicAPI.Common.Mappings.IdentityMappings;
+namespace ClinicAPI.Common.Mappings.IdentityMappings;
 
 public static class RoleMappings
 {

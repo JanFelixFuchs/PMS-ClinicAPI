@@ -1,4 +1,4 @@
-namespace PMS_ClinicAPI.Common.Utils.Conversions.DateTimes;
+namespace ClinicAPI.Common.Utils.Conversions.DateTimes;
 
 public static class DateTimeExtensions
 {

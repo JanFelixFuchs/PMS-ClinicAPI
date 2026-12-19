@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace PMS_ClinicAPI.Common.InputModels.RoomInputModels;
+namespace ClinicAPI.Common.InputModels.RoomInputModels;
 
 public record CreateRoomCategoryInputModel(
     [Required] string Name,

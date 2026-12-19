@@ -1,7 +1,7 @@
 using System.ComponentModel.DataAnnotations;
 using Domain.Common.Enums;
 
-namespace PMS_ClinicAPI.Common.InputModels.DeviceInputModels;
+namespace ClinicAPI.Common.InputModels.DeviceInputModels;
 
 public record CreateDeviceInputModel(
     [Required] string Name,

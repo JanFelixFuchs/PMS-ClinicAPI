@@ -1,8 +1,8 @@
 using Application.UseCases.UserUseCases.Commands.CreateUserCommand;
 using Application.UseCases.UserUseCases.Commands.UpdateUserCommand;
-using PMS_ClinicAPI.Common.InputModels.IdentityInputModels;
+using ClinicAPI.Common.InputModels.IdentityInputModels;
 
-namespace PMS_ClinicAPI.Common.Mappings.IdentityMappings;
+namespace ClinicAPI.Common.Mappings.IdentityMappings;
 
 public static class UserMappings
 {

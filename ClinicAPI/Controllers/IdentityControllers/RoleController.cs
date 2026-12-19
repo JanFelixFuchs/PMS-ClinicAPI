@@ -4,19 +4,19 @@ using Application.Common.Providers;
 using Application.UseCases.RoleUseCases.Commands.DeleteRoleCommand;
 using Application.UseCases.RoleUseCases.Queries.ReadRoleQuery;
 using Application.UseCases.RoleUseCases.Queries.ReadRolesQuery;
+using ClinicAPI.Common.Authorization;
+using ClinicAPI.Common.Base;
+using ClinicAPI.Common.InputModels.IdentityInputModels;
+using ClinicAPI.Common.Mappings.IdentityMappings;
+using ClinicAPI.Common.Utils.Returns;
 using Infrastructure.Common.Configuration;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Options;
-using PMS_ClinicAPI.Common.Authorization;
-using PMS_ClinicAPI.Common.Base;
-using PMS_ClinicAPI.Common.InputModels.IdentityInputModels;
-using PMS_ClinicAPI.Common.Mappings.IdentityMappings;
-using PMS_ClinicAPI.Common.Utils.Returns;
 using Swashbuckle.AspNetCore.Annotations;
 
-namespace PMS_ClinicAPI.Controllers.IdentityControllers;
+namespace ClinicAPI.Controllers.IdentityControllers;
 
 [ApiController]
 [Route("api/roles")]

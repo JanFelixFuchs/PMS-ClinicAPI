@@ -1,12 +1,12 @@
+using ClinicAPI.Common.Logging;
+using ClinicAPI.Common.Utils.Helper;
+using ClinicAPI.Common.Utils.Returns;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Options;
-using PMS_ClinicAPI.Common.Logging;
-using PMS_ClinicAPI.Common.Utils.Helper;
-using PMS_ClinicAPI.Common.Utils.Returns;
 using Utils.Exceptions.Base;
 using Utils.Exceptions.CustomExceptions;
 
-namespace PMS_ClinicAPI.Common.Middleware;
+namespace ClinicAPI.Common.Middleware;
 
 public class GlobalExceptionHandlerMiddleware(
     IOptions<JsonOptions> jsonOptions,

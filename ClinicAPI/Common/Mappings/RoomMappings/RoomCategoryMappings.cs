@@ -1,8 +1,8 @@
 using Application.UseCases.RoomCategoryUseCases.Commands.CreateRoomCategoryCommand;
 using Application.UseCases.RoomCategoryUseCases.Commands.UpdateRoomCategoryCommand;
-using PMS_ClinicAPI.Common.InputModels.RoomInputModels;
+using ClinicAPI.Common.InputModels.RoomInputModels;
 
-namespace PMS_ClinicAPI.Common.Mappings.RoomMappings;
+namespace ClinicAPI.Common.Mappings.RoomMappings;
 
 public static class RoomCategoryMappings
 {

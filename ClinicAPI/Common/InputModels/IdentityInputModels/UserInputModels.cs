@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace PMS_ClinicAPI.Common.InputModels.IdentityInputModels;
+namespace ClinicAPI.Common.InputModels.IdentityInputModels;
 
 public record CreateUserInputModel(
     [Required] string Username,

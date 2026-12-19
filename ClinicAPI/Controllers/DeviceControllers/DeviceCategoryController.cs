@@ -4,19 +4,19 @@ using Application.Common.Providers;
 using Application.UseCases.DeviceCategoryUseCases.Commands.DeleteDeviceCategoryCommand;
 using Application.UseCases.DeviceCategoryUseCases.Queries.ReadDeviceCategoriesQuery;
 using Application.UseCases.DeviceCategoryUseCases.Queries.ReadDeviceCategoryQuery;
+using ClinicAPI.Common.Authorization;
+using ClinicAPI.Common.Base;
+using ClinicAPI.Common.InputModels.DeviceInputModels;
+using ClinicAPI.Common.Mappings.DeviceMappings;
+using ClinicAPI.Common.Utils.Returns;
 using Infrastructure.Common.Configuration;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.Extensions.Options;
-using PMS_ClinicAPI.Common.Authorization;
-using PMS_ClinicAPI.Common.Base;
-using PMS_ClinicAPI.Common.InputModels.DeviceInputModels;
-using PMS_ClinicAPI.Common.Mappings.DeviceMappings;
-using PMS_ClinicAPI.Common.Utils.Returns;
 using Swashbuckle.AspNetCore.Annotations;
 
-namespace PMS_ClinicAPI.Controllers.DeviceControllers;
+namespace ClinicAPI.Controllers.DeviceControllers;
 
 [ApiController]
 [Route("api/deviceCategories")]

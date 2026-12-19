@@ -1,7 +1,7 @@
 using Application.UseCases.ResultUseCases.Commands.CreateResultCommand;
-using PMS_ClinicAPI.Common.InputModels.AppointmentInputModels;
+using ClinicAPI.Common.InputModels.AppointmentInputModels;
 
-namespace PMS_ClinicAPI.Common.Mappings.AppointmentMappings;
+namespace ClinicAPI.Common.Mappings.AppointmentMappings;
 
 public static class ResultMappings
 {

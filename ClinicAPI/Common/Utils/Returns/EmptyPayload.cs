@@ -1,3 +1,3 @@
-namespace PMS_ClinicAPI.Common.Utils.Returns;
+namespace ClinicAPI.Common.Utils.Returns;
 
 public abstract class EmptyPayload;

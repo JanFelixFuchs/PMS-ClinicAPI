@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace PMS_ClinicAPI.Common.InputModels.DeviceInputModels;
+namespace ClinicAPI.Common.InputModels.DeviceInputModels;
 
 public record CreateDeviceCategoryInputModel(
     [Required] string Name,

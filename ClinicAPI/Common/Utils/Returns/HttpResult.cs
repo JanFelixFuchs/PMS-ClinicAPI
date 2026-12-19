@@ -3,7 +3,7 @@ using Utils.Exceptions.Base;
 using Utils.Exceptions.Errors.Field;
 using Utils.Exceptions.Errors.Types;
 
-namespace PMS_ClinicAPI.Common.Utils.Returns;
+namespace ClinicAPI.Common.Utils.Returns;
 
 public class HttpResult<T>
 {

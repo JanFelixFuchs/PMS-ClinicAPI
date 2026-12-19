@@ -1,7 +1,7 @@
+using ClinicAPI.Common.Authorization;
 using Microsoft.AspNetCore.Authorization;
-using PMS_ClinicAPI.Common.Authorization;
 
-namespace PMS_ClinicAPI;
+namespace ClinicAPI;
 
 public static class DependencyInjection
 {

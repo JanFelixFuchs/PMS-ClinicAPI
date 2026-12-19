@@ -1,7 +1,7 @@
 using System.Text.Json;
 using System.Text.Json.Serialization;
 
-namespace PMS_ClinicAPI.Common.Utils.Conversions.DateTimes;
+namespace ClinicAPI.Common.Utils.Conversions.DateTimes;
 
 public class UtcDateTimeConverter : JsonConverter<DateTime>
 {

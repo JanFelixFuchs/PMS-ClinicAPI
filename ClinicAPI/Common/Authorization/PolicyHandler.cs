@@ -1,9 +1,9 @@
+using ClinicAPI.Common.Logging;
 using Domain.Common.Enums;
 using Microsoft.AspNetCore.Authorization;
-using PMS_ClinicAPI.Common.Logging;
 using Utils.Authentication;
 
-namespace PMS_ClinicAPI.Common.Authorization;
+namespace ClinicAPI.Common.Authorization;
 
 public class PolicyHandler(ILogger<PolicyHandler> logger) 
     : AuthorizationHandler<PolicyRequirement>

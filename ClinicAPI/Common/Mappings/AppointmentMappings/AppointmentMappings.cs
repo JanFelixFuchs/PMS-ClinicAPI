@@ -1,8 +1,8 @@
 using Application.UseCases.AppointmentUseCases.Commands.CreateAppointmentCommand;
 using Application.UseCases.AppointmentUseCases.Commands.UpdateAppointmentCommand;
-using PMS_ClinicAPI.Common.InputModels.AppointmentInputModels;
+using ClinicAPI.Common.InputModels.AppointmentInputModels;
 
-namespace PMS_ClinicAPI.Common.Mappings.AppointmentMappings;
+namespace ClinicAPI.Common.Mappings.AppointmentMappings;
 
 public static  class AppointmentMappings
 {

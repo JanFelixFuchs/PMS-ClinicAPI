@@ -1,8 +1,8 @@
 using Application.UseCases.AppointmentCategoryUseCases.Commands.CreateAppointmentCategoryCommand;
 using Application.UseCases.AppointmentCategoryUseCases.Commands.UpdateAppointmentCategoryCommand;
-using PMS_ClinicAPI.Common.InputModels.AppointmentInputModels;
+using ClinicAPI.Common.InputModels.AppointmentInputModels;
 
-namespace PMS_ClinicAPI.Common.Mappings.AppointmentMappings;
+namespace ClinicAPI.Common.Mappings.AppointmentMappings;
 
 public static class AppointmentCategoryMappings
 {
