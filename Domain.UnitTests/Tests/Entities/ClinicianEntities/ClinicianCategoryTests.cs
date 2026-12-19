@@ -2,7 +2,7 @@ using FluentAssertions;
 using TestUtils.Builders.ClinicianBuilders;
 using InvalidOperationException = Domain.Common.Exceptions.InvalidOperationException;
 
-namespace Domain.Tests.Tests.Entities.ClinicianEntities;
+namespace Domain.UnitTests.Tests.Entities.ClinicianEntities;
 
 public class ClinicianCategoryTests
 {

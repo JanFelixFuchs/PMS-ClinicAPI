@@ -2,7 +2,7 @@ using FluentAssertions;
 using TestUtils.Builders.DeviceBuilders;
 using InvalidOperationException = Domain.Common.Exceptions.InvalidOperationException;
 
-namespace Domain.Tests.Tests.Entities.DeviceEntities;
+namespace Domain.UnitTests.Tests.Entities.DeviceEntities;
 
 public class DeviceCategoryTests
 {

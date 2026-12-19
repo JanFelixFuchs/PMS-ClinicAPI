@@ -1,7 +1,7 @@
 using Domain.Common.Base;
 using Domain.Entities.IdentityEntities;
 
-namespace Domain.Tests.Utils.Models.Category;
+namespace Domain.UnitTests.Utils.Models.Category;
 
 public class TestCategory(
     Clinic clinic,

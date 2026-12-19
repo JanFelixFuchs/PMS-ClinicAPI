@@ -6,7 +6,7 @@ using TestUtils.Constants;
 using Utils.Exceptions.CustomExceptions;
 using Utils.Exceptions.Errors.Codes;
 
-namespace Domain.Tests.Tests.Common.ValueObjects;
+namespace Domain.UnitTests.Tests.Common.ValueObjects;
 
 public class ContactInformationTests
 {

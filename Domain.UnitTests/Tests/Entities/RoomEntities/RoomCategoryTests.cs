@@ -2,7 +2,7 @@ using FluentAssertions;
 using TestUtils.Builders.RoomBuilders;
 using InvalidOperationException = Domain.Common.Exceptions.InvalidOperationException;
 
-namespace Domain.Tests.Tests.Entities.RoomEntities;
+namespace Domain.UnitTests.Tests.Entities.RoomEntities;
 
 public class RoomCategoryTests
 {

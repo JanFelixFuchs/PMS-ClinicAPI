@@ -3,7 +3,7 @@ using FluentAssertions;
 using Utils.Exceptions.CustomExceptions;
 using Utils.Exceptions.Errors.Codes;
 
-namespace Domain.Tests.Tests.Common.Utils.PropertyValidation;
+namespace Domain.UnitTests.Tests.Common.Utils.PropertyValidation;
 
 public class PropertyValidationHelperTests
 {   

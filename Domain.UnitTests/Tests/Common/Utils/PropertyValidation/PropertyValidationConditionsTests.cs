@@ -4,7 +4,7 @@ using TestUtils.Constants;
 using TestUtils.Models;
 using Utils.Exceptions.Errors.Codes;
 
-namespace Domain.Tests.Tests.Common.Utils.PropertyValidation;
+namespace Domain.UnitTests.Tests.Common.Utils.PropertyValidation;
 
 public class PropertyValidationConditionsTests
 {

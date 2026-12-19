@@ -10,7 +10,7 @@ using TestUtils.Helper;
 using Utils.Exceptions.CustomExceptions;
 using Utils.Exceptions.Errors.Codes;
 
-namespace Domain.Tests.Tests.Entities.IdentityEntities;
+namespace Domain.UnitTests.Tests.Entities.IdentityEntities;
 
 public class ClinicTests
 {

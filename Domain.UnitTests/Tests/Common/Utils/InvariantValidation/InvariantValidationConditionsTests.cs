@@ -1,10 +1,10 @@
 using Domain.Common.Utils.InvariantValidation;
-using Domain.Tests.Utils.Models.Interfaces;
+using Domain.UnitTests.Utils.Models.Interfaces;
 using FluentAssertions;
 using TestUtils.Models;
 using Utils.Exceptions.Errors.Codes;
 
-namespace Domain.Tests.Tests.Common.Utils.InvariantValidation;
+namespace Domain.UnitTests.Tests.Common.Utils.InvariantValidation;
 
 public class InvariantValidationConditionsTests
 {

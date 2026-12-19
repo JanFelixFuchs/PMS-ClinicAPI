@@ -9,7 +9,7 @@ using Utils.Exceptions.CustomExceptions;
 using Utils.Exceptions.Errors.Codes;
 using InvalidOperationException = Domain.Common.Exceptions.InvalidOperationException;
 
-namespace Domain.Tests.Tests.Entities.RoomEntities;
+namespace Domain.UnitTests.Tests.Entities.RoomEntities;
 
 public class RoomTests
 {

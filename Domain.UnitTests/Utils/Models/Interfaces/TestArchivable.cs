@@ -1,6 +1,6 @@
 using Domain.Common.Interfaces;
 
-namespace Domain.Tests.Utils.Models.Interfaces;
+namespace Domain.UnitTests.Utils.Models.Interfaces;
 
 public record TestArchivable(bool IsArchived) : IArchivable
 {

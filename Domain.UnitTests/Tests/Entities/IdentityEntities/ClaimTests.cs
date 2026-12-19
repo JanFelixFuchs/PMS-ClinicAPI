@@ -7,7 +7,7 @@ using Utils.Exceptions.Errors.Codes;
 using Claim = Domain.Entities.IdentityEntities.Claim;
 using InvalidOperationException = Domain.Common.Exceptions.InvalidOperationException;
 
-namespace Domain.Tests.Tests.Entities.IdentityEntities;
+namespace Domain.UnitTests.Tests.Entities.IdentityEntities;
 
 public class ClaimTests
 {

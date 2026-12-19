@@ -5,7 +5,7 @@ using TestUtils.Constants;
 using Utils.Exceptions.CustomExceptions;
 using Utils.Exceptions.Errors.Codes;
 
-namespace Domain.Tests.Tests.Common.Utils.Helper;
+namespace Domain.UnitTests.Tests.Common.Utils.Helper;
 
 public class FileHelperTests
 {

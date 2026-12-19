@@ -10,7 +10,7 @@ using Utils.Exceptions.CustomExceptions;
 using Utils.Exceptions.Errors.Codes;
 using InvalidOperationException = Domain.Common.Exceptions.InvalidOperationException;
 
-namespace Domain.Tests.Tests.Entities.ClinicianEntities;
+namespace Domain.UnitTests.Tests.Entities.ClinicianEntities;
 
 public class ClinicianTests
 {

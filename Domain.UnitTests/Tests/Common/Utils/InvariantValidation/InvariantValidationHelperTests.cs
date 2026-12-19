@@ -3,7 +3,7 @@ using FluentAssertions;
 using Utils.Exceptions.Errors.Codes;
 using InvalidOperationException = Domain.Common.Exceptions.InvalidOperationException;
 
-namespace Domain.Tests.Tests.Common.Utils.InvariantValidation;
+namespace Domain.UnitTests.Tests.Common.Utils.InvariantValidation;
 
 public class InvariantValidationHelperTests
 {

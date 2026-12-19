@@ -1,9 +1,9 @@
 using Domain.Entities.IdentityEntities;
-using Domain.Tests.Utils.Models.Category;
+using Domain.UnitTests.Utils.Models.Category;
 using TestUtils.Builders.AuthBuilders;
 using TestUtils.Constants;
 
-namespace Domain.Tests.Utils.Builders.CategoryBuilders;
+namespace Domain.UnitTests.Utils.Builders.CategoryBuilders;
 
 public class TestCategoryBuilder
 {

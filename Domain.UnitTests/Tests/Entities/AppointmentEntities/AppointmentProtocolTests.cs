@@ -14,7 +14,7 @@ using Utils.Exceptions.Errors.Codes;
 using InvalidOperationException = Domain.Common.Exceptions.InvalidOperationException;
 
 
-namespace Domain.Tests.Tests.Entities.AppointmentEntities;
+namespace Domain.UnitTests.Tests.Entities.AppointmentEntities;
 
 public class AppointmentProtocolTests
 {

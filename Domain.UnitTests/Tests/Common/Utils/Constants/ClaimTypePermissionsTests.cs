@@ -2,7 +2,7 @@ using Domain.Common.Enums;
 using Domain.Common.Utils.Constants;
 using FluentAssertions;
 
-namespace Domain.Tests.Tests.Common.Utils.Constants;
+namespace Domain.UnitTests.Tests.Common.Utils.Constants;
 
 public class ClaimTypePermissionsTests
 {

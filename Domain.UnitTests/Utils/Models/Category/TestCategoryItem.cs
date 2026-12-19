@@ -1,6 +1,6 @@
 using Domain.Common.Interfaces;
 
-namespace Domain.Tests.Utils.Models.Category;
+namespace Domain.UnitTests.Utils.Models.Category;
 
 public class TestCategoryItem : IEntity
 {

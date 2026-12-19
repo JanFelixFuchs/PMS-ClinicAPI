@@ -1,13 +1,13 @@
 using Domain.Common.Utils.Constants;
-using Domain.Tests.Utils.Builders.CategoryBuilders;
-using Domain.Tests.Utils.Models.Category;
+using Domain.UnitTests.Utils.Builders.CategoryBuilders;
+using Domain.UnitTests.Utils.Models.Category;
 using FluentAssertions;
 using TestUtils.Constants;
 using Utils.Exceptions.CustomExceptions;
 using Utils.Exceptions.Errors.Codes;
 using InvalidOperationException = Domain.Common.Exceptions.InvalidOperationException;
 
-namespace Domain.Tests.Tests.Common.Base;
+namespace Domain.UnitTests.Tests.Common.Base;
 
 public class CategoryBaseTests
 {
