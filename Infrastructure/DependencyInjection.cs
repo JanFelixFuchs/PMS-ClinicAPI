@@ -21,6 +21,7 @@ using Infrastructure.Repositories.PatientRepositories;
 using Infrastructure.Repositories.RoomRepositories;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection;
+using Npgsql;
 
 namespace Infrastructure;
 
@@ -31,18 +32,18 @@ public static class DependencyInjection
         DatabaseSettings databaseSettings)
     {
         // Building connection string
-        var connectionString = $"Server={databaseSettings.Server};" +
-                               $"Database={databaseSettings.Database};" +
-                               $"Uid={databaseSettings.User};" +
-                               $"Pwd={databaseSettings.Password};" +
-                               $"Port={databaseSettings.Port}";
+        var connectionString = new NpgsqlConnectionStringBuilder
+        {
+            Host = databaseSettings.Server,
+            Port = databaseSettings.Port,
+            Database = databaseSettings.Database,
+            Username = databaseSettings.User,
+            Password = databaseSettings.Password
+        }.ConnectionString;
         
         // Adding database context
-        serviceCollection.AddDbContext<DatabaseContext>(options =>
-            options.UseMySql(
-                connectionString, 
-                ServerVersion.Parse(databaseSettings.Version), 
-                builder =>
+        serviceCollection.AddDbContext<DatabaseContext>(options => 
+            options.UseNpgsql(connectionString, builder =>
             {
                 builder.MigrationsAssembly("ClinicAPI");
             }));
