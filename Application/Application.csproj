@@ -18,11 +18,4 @@
       <ProjectReference Include="..\Domain\Domain.csproj" />
     </ItemGroup>
 
-    <ItemGroup>
-      <Folder Include="UseCases\AuthUseCases\Commands\" />
-      <Folder Include="UseCases\RoleUseCases\Commands\" />
-      <Folder Include="UseCases\RoleUseCases\Queries\" />
-      <Folder Include="UseCases\UserUseCases\Queries\" />
-    </ItemGroup>
-    
 </Project>
