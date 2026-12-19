@@ -1,5 +1,6 @@
 using System.Net;
 using Application.Common.OutputModels.IdentityOutputModels;
+using Application.Common.Providers;
 using Application.UseCases.UserUseCases.Commands.ArchiveUserCommand;
 using Application.UseCases.UserUseCases.Commands.DeleteUserCommand;
 using Application.UseCases.UserUseCases.Commands.UnarchiveUserCommand;
@@ -11,7 +12,6 @@ using ClinicAPI.Common.InputModels.IdentityInputModels;
 using ClinicAPI.Common.Mappings.IdentityMappings;
 using ClinicAPI.Common.Utils.Returns;
 using Infrastructure.Common.Configuration;
-using Infrastructure.Common.Providers;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
@@ -26,7 +26,7 @@ public class UserController(
     ILogger<UserController> logger, 
     IOptions<CookieSettings> cookieSettings,
     IOptions<JwtSettings> jwtSettings,
-    DateTimeProvider dateTimeProvider,
+    IDateTimeProvider dateTimeProvider,
     ISender sender) 
     : CustomControllerBase<UserController>(logger, cookieSettings, jwtSettings, dateTimeProvider, sender)
 {

@@ -1,5 +1,6 @@
 using System.Net;
 using Application.Common.OutputModels.PatientOutputModels;
+using Application.Common.Providers;
 using Application.UseCases.PatientUseCases.Commands.ArchivePatientCommand;
 using Application.UseCases.PatientUseCases.Commands.DeletePatientCommand;
 using Application.UseCases.PatientUseCases.Commands.UnarchivePatientCommand;
@@ -11,7 +12,6 @@ using ClinicAPI.Common.InputModels.PatientInputModels;
 using ClinicAPI.Common.Mappings.PatientMappings;
 using ClinicAPI.Common.Utils.Returns;
 using Infrastructure.Common.Configuration;
-using Infrastructure.Common.Providers;
 using MediatR;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
@@ -26,7 +26,7 @@ public class PatientController(
     ILogger<PatientController> logger, 
     IOptions<CookieSettings> cookieSettings,
     IOptions<JwtSettings> jwtSettings, 
-    DateTimeProvider dateTimeProvider,
+    IDateTimeProvider dateTimeProvider,
     ISender sender)
     : CustomControllerBase<PatientController>(logger, cookieSettings, jwtSettings, dateTimeProvider, sender)
 {
