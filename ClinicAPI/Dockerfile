@@ -1,4 +1,4 @@
-﻿FROM mcr.microsoft.com/dotnet/sdk:9.0 AS build
+﻿FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 WORKDIR /src
 
 COPY ["Domain/Domain.csproj", "Domain/"]
@@ -7,20 +7,29 @@ COPY ["Infrastructure/Infrastructure.csproj", "Infrastructure/"]
 COPY ["Utils/Utils.csproj", "Utils/"]
 COPY ["ClinicAPI/ClinicAPI.csproj", "ClinicAPI/"]
 
-RUN dotnet restore "ClinicAPI/ClinicAPI.csproj"
+RUN --mount=type=cache,target=/root/.nuget/packages \
+    dotnet restore "ClinicAPI/ClinicAPI.csproj"
 
-COPY . .
-RUN dotnet publish "ClinicAPI/ClinicAPI.csproj"  \
-    --configuration Release \
-    --no-restore \
-    --output /app/publish
+COPY Domain/ Domain/
+COPY Application/ Application/
+COPY Infrastructure/ Infrastructure/
+COPY Utils/ Utils/
+COPY ClinicAPI/ ClinicAPI/
 
-FROM mcr.microsoft.com/dotnet/aspnet:9.0 AS runtime
+RUN --mount=type=cache,target=/root/.nuget/packages \
+    dotnet publish "ClinicAPI/ClinicAPI.csproj" \
+        --configuration Release \
+        --no-restore \
+        --no-self-contained \
+        --output /app/publish \
+        -p:UseAppHost=false
+
+FROM mcr.microsoft.com/dotnet/aspnet:11.0-resolute-chiseled AS final
 WORKDIR /app
 
-ENV ASPNETCORE_URLS=http://+:8080
- 
 COPY --from=build /app/publish .
+
+USER $APP_UID
 
 EXPOSE 8080
 
