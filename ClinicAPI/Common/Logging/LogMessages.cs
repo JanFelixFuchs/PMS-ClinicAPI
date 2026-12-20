@@ -7,6 +7,9 @@ public static class LogMessages
     public const string EndpointCallSucceeded = "{Endpoint} endpoint call completed successfully with status code {StatusCode}";
     public const string EndpointCallFailed = "{Endpoint} endpoint call failed with status code {StatusCode}, error type {ErrorType} and message '{Message}'";
     
+    // Configuration validation
+    public const string ConfigurationValidationFailed = "Configuration validation failed";
+    
     // Input model validation
     public const string InputModelValidationFailed = "Input model validation failed: '{Messages}'";
     

@@ -16,6 +16,7 @@ using Infrastructure.Common.Configuration;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.EntityFrameworkCore;
+using Microsoft.Extensions.Options;
 using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi;
 using Serilog;
@@ -227,6 +228,19 @@ builder.Services.AddSwaggerGen(options =>
 // Building web application
 var app = builder.Build();
 
+// Validating configuration objects
+try
+{
+    await app.Services.GetRequiredService<IAsyncStartupValidator>().ValidateAsync();
+}
+catch (Exception exception)
+{
+    Log.Fatal(exception, LogMessages.ConfigurationValidationFailed);
+    await Log.CloseAndFlushAsync();
+    Environment.ExitCode = 1;
+    return;
+}
+
 // Checking database connectivity
 using (var scope = app.Services.CreateScope())
 {
@@ -244,6 +258,7 @@ using (var scope = app.Services.CreateScope())
     {
         Log.Fatal(LogMessages.DatabaseConnectionFailed);
         await Log.CloseAndFlushAsync();
+        Environment.ExitCode = 1;
         return;
     }
 }
