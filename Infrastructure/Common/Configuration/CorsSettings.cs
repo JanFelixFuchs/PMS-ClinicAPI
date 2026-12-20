@@ -6,6 +6,6 @@ public class CorsSettings
 {
     public const string SectionName = "CorsSettings";
     
-    [Required]
+    [Required, MinLength(1)]
     public required string[] AllowedOrigins { get; init; }
 }

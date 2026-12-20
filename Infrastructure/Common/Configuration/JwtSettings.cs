@@ -12,7 +12,7 @@ public class JwtSettings
     [Required]
     public required string Audience { get; init; }
     
-    [Required]
+    [Required, MinLength(32)]
     public required string Secret { get; init; }
     
     [Required, Range(1, 1440)]
