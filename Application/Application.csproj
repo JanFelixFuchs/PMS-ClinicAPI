@@ -10,8 +10,6 @@
       <PackageReference Include="FluentValidation" Version="12.2.0" />
       <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.2.0" />
       <PackageReference Include="MediatR" Version="15.0.0" />
-      <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="11.0.1" />
-      <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="11.0.1" />
     </ItemGroup>
 
     <ItemGroup>
