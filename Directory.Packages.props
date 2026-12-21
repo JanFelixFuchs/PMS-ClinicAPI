@@ -42,5 +42,6 @@
 
   <ItemGroup Label="Transitive Overrides">
     <PackageVersion Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="11.0.1" />
   </ItemGroup>
 </Project>
