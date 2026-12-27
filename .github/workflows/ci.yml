@@ -28,3 +28,14 @@ jobs:
     uses: ./.github/workflows/_image.yml
     with:
       publication: false
+
+  image-publication:
+    if: github.event_name == 'push'
+    needs: [build-and-test, secret-scan]
+    permissions: 
+      contents: read
+      packages: write
+      id-token: write
+    uses: ./.github/workflows/_image.yml
+    with:
+      publication: true
