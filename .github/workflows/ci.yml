@@ -19,3 +19,12 @@ jobs:
 
   secret-scan:
     uses: ./.github/workflows/_secret-scan.yml
+
+  image-build-and-scan:
+    if: github.event_name == 'pull_request'
+    needs: [build-and-test, secret-scan]
+    permissions: 
+      contents: read
+    uses: ./.github/workflows/_image.yml
+    with:
+      publication: false
