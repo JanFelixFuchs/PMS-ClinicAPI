@@ -147,6 +147,9 @@ builder.Services.AddInfrastructureLayerDependencies(builder.Configuration
     .Get<DatabaseSettings>() ?? throw new InvalidConfigurationException(DatabaseSettings.SectionName));
 builder.Services.AddApiLayerDependencies();
 
+// Adding health checks
+builder.Services.AddHealthChecks();
+
 // Adding jwt authentication
 builder.Services.AddAuthentication(JwtBearerDefaults.AuthenticationScheme)
     .AddJwtBearer(options =>
@@ -316,6 +319,9 @@ app.UseAuthorization();
 
 // Mapping controllers
 app.MapControllers();
+
+// Mapping health endpoint
+app.MapHealthChecks("/api/health").AllowAnonymous();
 
 // Starting application
 app.Run();
