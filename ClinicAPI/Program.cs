@@ -257,9 +257,9 @@ using (var scope = app.Services.CreateScope())
         await databaseContext.Database.MigrateAsync();
         Log.Information(LogMessages.DatabaseMigrationsSucceeded);
     }
-    catch (Exception)
+    catch (Exception exception)
     {
-        Log.Fatal(LogMessages.DatabaseConnectionFailed);
+        Log.Fatal(exception, LogMessages.DatabaseConnectionFailed);
         await Log.CloseAndFlushAsync();
         Environment.ExitCode = 1;
         return;
