@@ -11,6 +11,20 @@ jobs:
   image:
     runs-on: ${{ vars.UBUNTU_VERSION }}
     timeout-minutes: 20
+    services:
+      postgres:
+        image: postgres:18.7-trixie@sha256:6ffe8a1f493d046f17c6ba72238347d9b9c63bf90d1dd385ecee394942eaf8bc # v18.7
+        env:
+          POSTGRES_DB: smoke
+          POSTGRES_USER: smoke
+          POSTGRES_PASSWORD: smoke-test-only
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U smoke"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
     steps:
       - name: checkout repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -60,3 +74,6 @@ jobs:
         with:
           name: scan-results
           path: scan-results.txt
+      
+      - name: smoke test
+        run: bash .github/scripts/smoke-test.sh
